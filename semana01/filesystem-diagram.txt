@@ -1,0 +1,118 @@
+SISTEMA DE ARCHIVOS LINUX
+=========================
+
+/
+├── home/
+│   └── usuario1/
+│       ├── Descargas/
+│       ├── Desktop/
+│       ├── Documentos/ 
+│       ├── Imágenes/ 
+│       ├── linux-lab/ 
+│       ├── Música/ 
+│       ├── Plantillas/ 
+│       ├── Público/ 
+│       └── Videos/ 
+│   
+├── etc/
+│   ├── Configuración del Sistema
+│   │   ├── passwd       # Usuarios del sistema
+│   │   ├── group        # Grupos de usuarios
+│   │   ├── hostname     # Nombre de tu máquina
+│   │   ├── hosts        # Resolución de nombres local
+│   │   ├── fstab        # Discos que se montan al inicio
+│   │   └── timezone     # Zona horaria (América/La_Paz)
+│   │ 
+│   ├── Configuración de Red
+│   │   ├── NetworkManager/  # Configuración de redes
+│   │   ├── netplan/        # Configuración de red moderna
+│   │   └── resolv.conf     # Servidores DNS
+│   │ 
+│   ├── Configuración de Programas
+│   │   ├── bash.bashrc     # Configuración global de bash
+│   │   ├── profile.d/      # Scripts de inicio
+│   │   ├── ssh/            # Configuración de SSH
+│   │   └── apt/            # Configuración de paquetes
+│   │ 
+│   ├── Seguridad y Usuario
+│   │   ├── sudoers         # Quién puede usar sudo
+│   │   ├── shadow          # Contraseñas (encriptadas)
+│   │   └── pam.d/          # Autenticación
+│   │
+│   └─── Inicio y Programacion
+│       ├── crontab         # Tareas programadas
+│       ├── cron.daily/     # Tareas diarias
+│       └── init.d/         # Scripts de inicio
+│
+├── var/
+│   ├── log/             # Todo el historial del sistema
+│   │   ├── syslog          # Registro principal
+│   │   ├── kern.log        # Mensajes del kernel
+│   │   ├── dmesg           # Lo que pasó al prender el PC
+│   │   ├── apt/            # Historial de programas instalados
+│   │   └── auth.log        # Inicios de sesión
+│   │
+│   ├── spool/           # Tareas Pendientes
+│   │   ├── cron/           # Tareas programadas por ejecutar  
+│   │   └── cups/           # Documentos por imprimir
+│   │
+│   ├── cache/           # Datos temporales que se reusan
+│   │   └── apt/            # Paquetes .deb descargados
+│   │
+│   ├── lib/             # Estado de aplicaciones
+│   │
+│   ├── backups/         # Copias de seguridad
+│   │
+│   └── tmp/             # Temporales (NO se borran al reiniciar)
+│   
+├── usr/
+│   ├o ── bin/
+│   │   ├── python3         # Python
+│   │   ├── git             # Control de versiones
+│   │   ├── vim             # Editor de texto
+│   │   ├── nan           # Editor simple
+│   │   └── tree            # Ver estructura de directorios
+│   │   
+│   ├── sbin/               # Comandos de administración 
+│   │   
+│   ├── lib/                # Código que usan los programas
+│   │  
+│   ├── lib64/              # Librerías para 64 bits
+│   │ 
+│   └── local/   
+│   │   ├── lib/            # Programas que compilas tú mismo
+│   │   └── bin/            # Tus programas manuales
+│   │
+│   ├── share/              # Datos compartidos
+│   │
+│   ├── games/              # Recursos de juegos 
+│   │   
+│   └── libexec/            # Programas internos
+│     
+├── boot/
+│   ├── vmlinuz             # Kernel
+│   └── grub/               # Congiguarcion de arranque 
+│  
+├── dev/
+│   ├── sda                 # Disco fisico  
+│   ├── sda1                # Particion 1 
+│   ├── sda2                # Particion 2 
+│   ├── sda3                # Particion 3 
+│   ├── null                # Agujeros negros
+│   └── random              # Aleatoriedad
+│ 
+├── proc/ 
+│   ├── cpuinfo             # Información del procesador (marca, velocidad, núcleos)
+│   ├── meminfo             # Información de la RAM (total, usada, libre)
+│   └── [PIDs]/             # Cada programa en ejecución tiene su carpeta
+│ 
+├── tmp/                  # Area temporal de trabajo de linux 
+│ 
+├── opt/                  # Aplicaciones externas que vienen con el sistema           
+│   └── microsoft/           
+│       └── msedge/
+│ 
+└── sys/
+    ├── class/              # Dispocitivos agrupados por función
+    ├── block/              # Dispocitivos de bloque 
+    └── device/             # Árbol completo de dispocitivos
